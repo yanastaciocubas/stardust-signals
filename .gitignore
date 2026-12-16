@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+
+# Data and generated outputs
+data/
+spark-warehouse/
+artifacts/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
