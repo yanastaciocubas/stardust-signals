@@ -65,6 +65,9 @@ stardust-signals/
 ```
 
 ---
+## Status
+
+In progress.
 
 ## Once Upon a Metric
 
